@@ -20,6 +20,3 @@ I’m currently working on a software startup <br>I’m currently learning: back
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=DESTROYERMJB&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=DESTROYERMJB&icon=0&color=4)](https://visitcount.itsvg.in)
